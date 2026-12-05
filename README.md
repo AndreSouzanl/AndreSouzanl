@@ -7,10 +7,18 @@
 ---
 
 ## 👋 Sobre mim
+Meu nome é André Luiz de Souza, tenho 49 anos e sou natural de Nova Lima, Minas Gerais.
 
-Olá! Sou **André Luiz de Souza**, desenvolvedor de software, apaixonado por tecnologia, programação e desenvolvimento web.
+Sou formado em Análise e Desenvolvimento de Sistemas e Desenvolvimento de Aplicativos Móveis, além de possuir pós-graduação em Desenvolvimento de Sistemas com Python.
 
-Estou sempre em busca de novos conhecimentos, explorando linguagens, ferramentas e frameworks para transformar ideias em soluções.
+Sou apaixonado por tecnologia, programação e desenvolvimento web. Estou sempre em busca de novos conhecimentos, explorando linguagens de programação, ferramentas e frameworks para aprimorar minhas habilidades.
+
+Atualmente, estou desenvolvendo meu projeto pessoal, o ListaFácil, com previsão de lançamento ainda este ano. A plataforma tem como objetivo ajudar as pessoas a organizarem suas listas de compras, tarefas e atividades do dia a dia.
+
+Acredito que a tecnologia é uma poderosa ferramenta para transformar ideias em soluções que facilitam a vida das pessoas. Por isso, sigo dedicado ao aprendizado contínuo e à construção da minha trajetória como desenvolvedor de software.
+           
+          
+
 
 - 🎓 Análise e Desenvolvimento de Sistemas.
 - 🎓 Desenvolvimento de Aplicativos Móveis.
